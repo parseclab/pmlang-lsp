@@ -1,0 +1,8 @@
+[tools]
+rust = "1.96"
+"cargo:cargo-dist" = "0.32.0"
+"cargo:git-cliff" = "2.13.1"
+hk = "1.48.0"
+
+[env]
+HK_PKL_BACKEND = "pklr"

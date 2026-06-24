@@ -1,0 +1,2 @@
+[patch."https://github.com/parseclab/pmlang"]
+pmlang-grammar = { path = "../pmlang/grammar" }
